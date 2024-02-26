@@ -2,4 +2,4 @@
 
 
 
-![entity relation](https://github.com/slydevruby/test-guru/blob/main/test-guru.wiki/er1.drawio.png)
+![entity relation](https://github.com/slydevruby/test-guru/public/scheme.drawio.png)
